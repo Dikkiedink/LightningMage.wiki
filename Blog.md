@@ -4,24 +4,20 @@ De herkansing moet over een maand ingeleverd worden dus dat krijg ik denk ik wel
 
 **26 Juli 2020**
 
-Deze week heb ik het belangrijkste deel van mijn game gemaakt. Namelijk bliksem magie en bijna alles wat er bij hoort (nog geen visueel effect voor de bliksem zelf, en ook nog geen geluid). De speler kan nu bliksem afschieten met een raycast. Ook dit heb ik kunnen kopiëren van mijn oude project wat een hoop tijd heeft gescheeld. De speler kan nu een poort openmaken met de bliksem magie. Ook heb ik gemaakt dat je ziet hoeveel magie je hebt, en dat laadt op na een 1 seconde. Nu kun je dus niet oneindig lang je bliksem gebruiken, want dat zou overdreven zijn. 
+Deze week heb ik het belangrijkste deel van mijn game gemaakt. Namelijk bliksem magie en bijna alles wat er bij hoort (nog geen visueel effect voor de bliksem zelf, en ook nog geen geluid). De speler kan nu bliksem afschieten met een raycast. Ook dit heb ik kunnen kopiëren van mijn oude project wat een hoop tijd heeft gescheeld. De speler kan nu een poort openmaken met de bliksem magie. Ook heb ik gemaakt dat je ziet hoeveel magie je hebt, en dat laadt op na een 1 seconde. Nu kun je dus niet oneindig lang je bliksem gebruiken, want dat zou overdreven zijn. Nu bijna alle basis dingen af zijn kan ik volgende week beginnen met het maken van de hele level.
 
-**22 Maart 2020**
+**2 Augustus 2020**
 
-Ben begonnen met de parkour game. Ik ga een soort runner maken waar je moet wegrennen van een grote muur. Je moet de muur doodschieten met een laserpistool die je in je hand hebt. Een soort boss battle. Niet heel erg origineel, maar dat lijkt me moeilijk genoeg voor mij. Misschien kan ik het nog interessant maken door veel te focussen op het thema en atmosfeer van de game. De Muur en platformen maken kan ik nu zelf door de tutorials van Brackeys. Het pistool weet ik nog niet precies hoe ik dat ga aanpakken. Volgende week moet dit al af en ik denk niet dat ik het nog haal, maar ik blijf er gewoon aan werken.
+De hele level is af. De game heeft nu 4 uitdagingen. Bij de eerste uitdaging moet je 2 poorten openmaken en een vijand verslaan als een soort tutorial. 
 
-**29 Maart 2020**
+Bij de tweede uitdaging is er een grote muur die de speler met bliksem moet optillen. De speler moet hierbij wel snel zijn, anders maakt de muur de speler plat. 
 
-Heb het niet afgekregen. Het pistool was te moeilijk om te maken. Ik wilde er nog een random tile spawner in proberen te zetten maar dat kreeg ik ook niet meer voor elkaar. Ik denk niet dat het slim is om de game in deze staat in te leveren.
+De derde uitdaging is een lift die de speler met behulp van zijn magie moet gaan laten bewegen. In de liftschacht is er ook een vijand die je moet verslaan. Deze uitdaging is misschien een beetje onduidelijk, en heb het niet helemaal goed uitgedacht, maar vond het zonde om de hele lift te gaan verwijderen. Ook werkt de lift niet helemaal goed met het script voor player movement.
 
-**31 Mei 2020**
+De vierde uitdaging is een soort van 'boss battle' of 'final battle'. Hier moet je twee vijanden verslaan. Niet super moeilijk maar vond het een leuke afsluiting voor de game. 
 
-Voor de herkansing ben ik gewoon verder gegaan aan de game die ik eigenlijk wilde inleveren. Ik heb besloten om de game een Terraria thema te geven, sinds de nieuwe update bijna uitkomt en het wel passend leek. Het is me gelukt om de random tile spawner er in te krijgen door middel van een tutorial. Het was makkelijker dan ik had verwacht. Je hebt een tile manager nodig die een lijstje aanmaakt. In dat lijstje kon ik zoveel mogelijk tiles plaatsen als ik maar wilde, dus een heel handig systeem. Ik ben zeer tevreden over wat ik nu al heb.
+Deze week heb ik dus ook de vijanden kunnen maken. Hiervoor heb ik een tutorial gekeken op youtube over hoe je rpg vijanden kan maken in Unity. Mijn vijanden zijn vrij simpel, ze gaan op je af als je in hun trigger area staat. Ik heb alleen nog niet gemaakt dat je health er van af gaat als ze je aanraken. Dat doe ik de volgende week wel. Ook probeer ik dan het script voor player movement te fixen.
 
-**7 Juni 2020**
+**6 Augustus 2020**
 
-Heel veel gedaan deze week. Heb het laserpistool toch nog kunnen maken. Je kunt nu de grote muur doodschieten, alhoewel de game dan wel crasht en ik weet niet precies waarom. Heb ook een 'Powerup' kunnen maken. Deze power up geeft ammo voor je laserpistool. Deze powerups spawnen nu wel heel erg random en is misschien een klein beetje oneerlijk, maar het werkt en daar ben ik blij om. Heb ook de sfeer van de game bepaald. Het speelt zich nu af in de hel waar je moet wegrennen van de Wall of Flesh, net zoals bij Terraria. Ik hoop dat ik nog tijd heb om zelfgemaakte 3D models er in te stoppen.
-
-**14 Juni 2020**
-
-De game is af. De game crasht niet meer als de Wall of Flesh dood gaat. Het had te maken met een paar scripts die probeerden te zoeken naar bepaalde functies in scripts van de Wall of Flesh, maar die waren er natuurlijk niet want de Wall of Flesh was dood, wat een crash veroorzaakte. Ook heb ik de main menu, win screen en death screen gemaakt. Je kunt nu namelijk ook dood gaan. Verder heb ik De Wall of Flesh ogen gegeven die de speler volgen. Een klein detail maar ik denk dat het alsnog veel toevoegt aan de atmosfeer van de game. Geluiden en muziek zitten nu ook in de game. Dat was een beetje uitvogelen hoe audio werkte in Unity maar het was uiteindelijk best makkelijk. En als laatste heb ik nog post processing toegevoegd voor bloom, grain, color correction en ambient occlusion omdat ik nog tijd over had. Ik ben erg blij hoe mijn game is geworden en heb veel geleerd van dit project.
+Veel stress deze laatste paar dagen. Ik heb player movement helemaal opnieuw moeten maken, het wilde maar niet werken met de lift. Omdat ik weinig tijd had, heb ik het simpel gehouden en een rigidbody van de speler gemaakt. Voor de rigidbody heb ik een simpele player movement script gemaakt die werkt met de lift. De speler kan nu ook dood en je kunt winnen. De main menu, win screen en death screen heb ik deze week ook snel gemaakt. Alle geluiden zitten er ook in. Het is een kleine game maar ik ben er blij mee.
