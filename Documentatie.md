@@ -29,4 +29,4 @@ Voor de audio heb ik wederom gebruik gemaakt van de Terraria Gamepedia waar alle
 
 De video is langer dan 1 minuut, ik hoop niet dat dat een super groot probleem is.
 
-[Youtube gameplay video](https://www.youtube.com/watch?v=zKbaraFfxSE&feature=youtu.be)
+[Youtube gameplay video](https://youtu.be/bnnL1fgwIXU)
