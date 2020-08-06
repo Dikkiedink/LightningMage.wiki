@@ -1,7 +1,7 @@
 # Documentatie
 Dit is de documentatie van mijn tweede game.
 
-Voor dit project moesten wij een game maken met een main mechanic die twee verschillende functies heeft. Bij Lightning Mage is de main mechanic de bliksem magie die de speler bezit. De bliksem magie kan vijanden dood maken, maar ook poorten en liften laten bewegen. Dit doe je door de magische bollen de schieten met je bliksem. Er is één uitzondering, en dat is wanneer de speler een muur tegen komt die hij eerst moet openen door middel van de magische bol te schieten, en vervolgens de muur moet openhouden zodat de speler er veilig onderdoor kan. Je houdt de muur open door het magische deel van de vallende muur met bliksem te beschieten. De hele game is erg klein, maar heeft wel meer dan 3 uitdagingen/puzzels.
+Voor dit project moesten wij een game maken met een main mechanic die twee verschillende functies heeft. Bij Lightning Mage is de main mechanic de bliksem magie die de speler bezit. De bliksem magie kan vijanden dood maken, maar ook poorten en liften laten bewegen. Dit doe je door de magische bollen de schieten met je bliksem. Er is één uitzondering, en dat is wanneer de speler een muur tegenkomt die hij eerst moet openen door middel van de magische bol te schieten, en vervolgens de muur moet openhouden zodat de speler er veilig onderdoor kan. Je houdt de muur open door het magische deel van de vallende muur met bliksem te beschieten. De hele game is erg klein, maar heeft wel meer dan 3 uitdagingen/puzzels.
 
 ## controls
 
