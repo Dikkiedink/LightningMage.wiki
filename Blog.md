@@ -4,7 +4,7 @@ De herkansing moet over een maand ingeleverd worden dus dat krijg ik denk ik wel
 
 **26 Juli 2020**
 
-Deze week heb ik het belangrijkste deel van mijn game gemaakt. Namelijk bliksem magie en bijna alles wat er bij hoort (nog geen visueel effect voor de bliksem zelf, en ook nog geen geluid). De speler kan nu bliksem afschieten met een raycast. Ook dit heb ik kunnen kopiëren van mijn oude project wat een hoop tijd heeft gescheeld. De speler kan nu een poort openmaken met de bliksem magie. Ook heb ik gemaakt dat je ziet hoeveel magie je hebt, en dat laadt op na een 1 seconde. Nu kun je dus niet oneindig lang je bliksem gebruiken, want dat zou overdreven zijn. Nu bijna alle basis dingen af zijn kan ik volgende week beginnen met het maken van de hele level.
+Deze week heb ik het belangrijkste deel van mijn game gemaakt. Namelijk bliksem magie en bijna alles wat erbij hoort (nog geen visueel effect voor de bliksem zelf, en ook nog geen geluid). De speler kan nu bliksem afschieten met een raycast. Ook dit heb ik kunnen kopiëren van mijn oude project wat een hoop tijd heeft gescheeld. De speler kan nu een poort openmaken met de bliksem magie. Ook heb ik gemaakt dat je ziet hoeveel magie je hebt, en dat laadt op na een 1 seconde. Nu kun je dus niet oneindig lang je bliksem gebruiken, want dat zou overdreven zijn. Nu bijna alle basis dingen af zijn kan ik volgende week beginnen met het maken van de hele level.
 
 **2 Augustus 2020**
 
